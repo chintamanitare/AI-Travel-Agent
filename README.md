@@ -20,6 +20,13 @@ An AI-powered travel guide assistant built using Google ADK and Gemini 2.5 Flash
 
 ## Setup Instructions
 
+
+### AI Agent Web Interface
+
+
+![AI Agent Screenshot](Screenshots/agent-ui.png)
+
+
 # Commands Used
 
 ## Create Virtual Environment
@@ -71,10 +78,6 @@ cat main.py
 ```bash
 adk web
 ```
-
-### AI Agent Web Interface
-
-![AI Agent Screenshot](Screenshots/agent-ui.png)
 
 
 ### Terminal Execution
